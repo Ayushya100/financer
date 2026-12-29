@@ -18,7 +18,7 @@ async function bootstrap() {
     try {
       // Function keeps TypeScript and bundlers from rewriting or bundling the import
       const load = new Function('s', 'return import(s)') as (
-        s: string,
+        s: string
       ) => Promise<{ emitReadySignal(server: unknown): boolean }>;
       (await load('@nx/js/ready-signal')).emitReadySignal(app.getHttpServer());
     } catch {
@@ -26,7 +26,7 @@ async function bootstrap() {
     }
   }
   Logger.log(
-    `🚀 Application is running on: http://localhost:${port}/${globalPrefix}`,
+    `🚀 Application is running on: http://localhost:${port}/${globalPrefix}`
   );
 }
 
