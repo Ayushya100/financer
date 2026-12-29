@@ -1,0 +1,16 @@
+{
+  "name": "identity-svc-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "implicitDependencies": ["identity-svc"],
+  "targets": {
+    "e2e": {
+      "command": "jest --passWithNoTests",
+      "outputs": ["{workspaceRoot}/coverage/{e2eProjectRoot}"],
+      "dependsOn": ["identity-svc:build", "identity-svc:serve"],
+      "options": {
+        "cwd": "apps/identity-svc-e2e"
+      }
+    }
+  }
+}

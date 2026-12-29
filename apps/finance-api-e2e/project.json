@@ -1,0 +1,16 @@
+{
+  "name": "finance-api-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "implicitDependencies": ["finance-api"],
+  "targets": {
+    "e2e": {
+      "command": "jest --passWithNoTests",
+      "outputs": ["{workspaceRoot}/coverage/{e2eProjectRoot}"],
+      "dependsOn": ["finance-api:build", "finance-api:serve"],
+      "options": {
+        "cwd": "apps/finance-api-e2e"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "rag-engine-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "implicitDependencies": ["rag-engine"],
+  "targets": {
+    "e2e": {
+      "command": "jest --passWithNoTests",
+      "outputs": ["{workspaceRoot}/coverage/{e2eProjectRoot}"],
+      "dependsOn": ["rag-engine:build", "rag-engine:serve"],
+      "options": {
+        "cwd": "apps/rag-engine-e2e"
+      }
+    }
+  }
+}
