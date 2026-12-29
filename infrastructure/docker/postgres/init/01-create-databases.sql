@@ -1,0 +1,3 @@
+CREATE DATABASE identity_db;
+CREATE DATABASE finance_db;
+CREATE DATABASE rag_db;
