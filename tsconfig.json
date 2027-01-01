@@ -2,5 +2,34 @@
   "extends": "./tsconfig.base.json",
   "compileOnSave": false,
   "files": [],
+  "references": [
+    {
+      "path": "./libs/common"
+    },
+    {
+      "path": "./apps/identity-svc-e2e"
+    },
+    {
+      "path": "./apps/finance-api-e2e"
+    },
+    {
+      "path": "./apps/finance-web-e2e"
+    },
+    {
+      "path": "./apps/rag-engine-e2e"
+    },
+    {
+      "path": "./apps/identity-svc"
+    },
+    {
+      "path": "./apps/finance-api"
+    },
+    {
+      "path": "./apps/finance-web"
+    },
+    {
+      "path": "./apps/rag-engine"
+    }
+  ],
   "compilerOptions": {}
 }

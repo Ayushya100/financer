@@ -1,0 +1,9 @@
+FROM node:24-bookworm-slim
+
+WORKDIR /workspace
+RUN npm install -g pnpm@12.31.0
+
+COPY . .
+RUN pnpm install --frozen-lockfile
+
+EXPOSE 3001 3002 3003 4200
