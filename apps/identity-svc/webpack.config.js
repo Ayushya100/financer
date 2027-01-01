@@ -2,6 +2,7 @@ const { NxAppWebpackPlugin } = require('@nx/webpack/app-plugin');
 const { join } = require('path');
 
 module.exports = {
+  resolve: { symlinks: false },
   output: {
     path: join(__dirname, '../../dist/apps/identity-svc'),
     clean: true,

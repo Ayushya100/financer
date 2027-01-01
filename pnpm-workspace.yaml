@@ -1,12 +1,13 @@
 packages:
+  - 'apps/*'
   - 'packages/*'
+  - 'libs/*'
 allowBuilds:
   '@parcel/watcher': false
+  '@scarf/scarf': true
   '@swc/core': false
-  nx: true
-  unrs-resolver: false
-  cypress: true
+  cypress: false
   esbuild: false
   lmdb: false
   msgpackr-extract: false
-  '@nestjs/core': false
+  nx: false
